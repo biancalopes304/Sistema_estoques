@@ -4,7 +4,7 @@ O **StockFlow** é um projeto de controle de estoque desenvolvido com o objetivo
 
 ## 🌐 Acesse o projeto
 
-🔗 [Visualizar StockFlow](https://biancalopes304.github.io/Sistema_estoques/)
+🔗 [Visualizar sistema](https://biancalopes304.github.io/Sistema_estoques/)
 
 📁 [Repositório no GitHub](https://github.com/biancalopes304/Sistema_estoques)
 
