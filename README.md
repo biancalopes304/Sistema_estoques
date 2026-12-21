@@ -2,6 +2,12 @@
 
 O **StockFlow** é um projeto de controle de estoque desenvolvido com o objetivo de praticar desenvolvimento Full Stack, integração entre Front-end, Back-end e banco de dados.
 
+## 🌐 Acesse o projeto
+
+🔗 [Visualizar StockFlow](https://biancalopes304.github.io/Sistema_estoques/)
+
+📁 [Repositório no GitHub](https://github.com/biancalopes304/Sistema_estoques)
+
 ## 🚀 Tecnologias utilizadas
 
 - HTML5
@@ -29,7 +35,12 @@ CONTROLE_ESTOQUES/
 │       ├── database/
 │       └── index.ts
 │
-└── FRONT-END/
+├── FRONT-END/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── docs/
     ├── index.html
     ├── style.css
     └── script.js
@@ -40,10 +51,6 @@ CONTROLE_ESTOQUES/
 Este projeto faz parte da minha jornada de aprendizado em Engenharia de Software, com foco no desenvolvimento Back-end, APIs REST, SQL e integração de sistemas.
 
 O projeto está em desenvolvimento e novas funcionalidades serão implementadas ao longo do processo.
-
-## 🔗 Repositório
-
-[GitHub — Sistema de Estoques](https://github.com/biancalopes304/Sistema_estoques)
 
 ---
 
