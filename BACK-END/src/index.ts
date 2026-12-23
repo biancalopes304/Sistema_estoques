@@ -5,7 +5,10 @@ import connection from './database/connection.js';
 const server = fastify();
 
 server.register(cors, {
-    origin: 'http://127.0.0.1:5501'
+    origin: [
+        'http://127.0.0.1:5501',
+        'https://biancalopes304.github.io'
+    ]
 });
 
 server.get('/produtos', async (req, res) =>{

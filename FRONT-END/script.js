@@ -17,7 +17,7 @@ async function enviar() {
     };
 
     try {
-        const resposta = await fetch("http://localhost:3333/produtos", {
+        const resposta = await fetch("https://sistema-estoques.onrender.com/produtos", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
