@@ -60,3 +60,29 @@ function itens2(nome, marca, quantidade) {
 
     add.appendChild(div);
 }
+
+async function carregarProdutos() {
+    try {
+        const resposta = await fetch(
+            "https://sistema-estoques.onrender.com/produtos"
+        );
+
+        const produtos = await resposta.json();
+
+        const add = document.getElementById("add");
+
+        add.innerHTML = "";
+
+        produtos.forEach(produto => {
+            itens2(
+                produto.nome,
+                produto.marca,
+                produto.quantidade
+            );
+        });
+
+    } catch (erro) {
+        console.log("Erro ao carregar produtos:", erro);
+    }
+}
+carregarProdutos();
