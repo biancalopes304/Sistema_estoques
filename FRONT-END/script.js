@@ -16,16 +16,27 @@ async function enviar() {
         categoria_id: categoria_id
     };
 
-    await fetch("http://localhost:3333/produtos",{
-        method:"POST",
-        headers: {
-            "Content-Type": "application/json"
-        },
-        body: JSON.stringify(dado)
-    });
+    try {
+        const resposta = await fetch("http://localhost:3333/produtos", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(dado)
+        });
 
+        if (!resposta.ok) {
+            throw new Error("Erro ao cadastrar produto");
+        }
 
-    itens2(nome, marca, quantidade);
+        itens2(nome, marca, quantidade);
+
+        alert("Produto cadastrado com sucesso!");
+
+    } catch (erro) {
+        console.log(erro);
+        alert("Não foi possível cadastrar o produto!");
+    }
 }
 
 function itens2(nome, marca, quantidade) {
