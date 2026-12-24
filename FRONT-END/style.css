@@ -1,18 +1,18 @@
-*{
+* {
     margin: 0;
 }
 
-header{
-  text-align: center;
-  background-color: gray;
+header {
+    text-align: center;
+    background-color: gray;
 }
 
-body{
+body {
     background-color: rgb(0, 0, 0);
 }
 
 /* itens do meio */
-#itens{
+#itens {
     background-color: gray;
     margin-top: 30px;
     width: 300px;
@@ -26,7 +26,8 @@ body{
     max-width: 300px;
     border-radius: 30px;
 }
-#add{
+
+#add {
     background-color: gray;
     margin-top: 30px;
     width: 300px;
@@ -39,4 +40,61 @@ body{
     gap: 10px;
     max-width: 300px;
     border-radius: 30px;
+}
+
+#pesquisaprodutos {
+    background-color: gray;
+
+    margin-top: 30px;
+    width: 300px;
+    padding: 40px;
+
+    align-items: center;
+    margin: auto;
+
+    margin-top: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    max-width: 300px;
+    border-radius: 30px;
+
+}
+#categoria{
+    background-color: white;
+    height: 30px;
+    border-radius: 10%;
+    border: none;
+    margin-top: 10px;
+    box-shadow: 0 4px 0 #000000;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+
+
+}
+#categoria:hover {
+    background-color: rgb(83, 80, 80);
+
+    transform: translateY(-2px) scale(1.03);
+
+}
+
+button {
+    background-color: white;
+    height: 30px;
+    border-radius: 10%;
+    border: none;
+    margin-top: 10px;
+    box-shadow: 0 4px 0 #000000;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+
+}
+
+button:hover {
+    background-color: rgb(83, 80, 80);
+
+    transform: translateY(-2px) scale(1.03);
+
 }

@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Controle de estoque</title>
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
@@ -14,9 +15,9 @@
     </header>
 
     <section>
-
         <div id="itens">
             <h2>CADASTRAR PRODUTO</h2>
+
 
             <label for="nome">Produto:</label>
             <input type="text" id="nome">
@@ -26,18 +27,40 @@
 
             <label for="quantidade">Quantidade:</label>
             <input type="number" id="quantidade" min="1">
+
             <select id="categoria">
                 <option value="1">Alimentos</option>
-                <option value="2">Roupas</option>
-                <option value="3">Limpeza</option>
-                <option value="4">Elétrica</option>
-                <option value="5">Item de casa</option>
+                <option value="2">Vestuário</option>
+                <option value="3">Bebidas</option>
+                <option value="4">Limpeza</option>
             </select>
 
             <button onclick="enviar()">Enviar</button>
         </div>
 
-        <div id="add"></div>
+        <div id="pesquisaprodutos">
+            <div id="barrapesquisa">
+                <h1 style="color: black; text-align: center;">Produtos</h1>
+
+                <label for="pesquisa">Buscar</label>
+                <input id="pesquisar" type="search" placeholder="Buscar...">
+
+                <button type="submit">Buscar</button>
+            </div>
+
+            <div class="filtros">
+                <button class="btn-filtro ativo" data-categoria="todos">Todos</button>
+                <button class="btn-filtro" data-categoria="1">Alimentos</button>
+                <button class="btn-filtro" data-categoria="2">Vestuário</button>
+                <!-- Adicione os outros IDs conforme estiverem cadastrados no seu banco -->
+                <button class="btn-filtro" data-categoria="3">Bebidas</button>
+                <button class="btn-filtro" data-categoria="4">Limpeza</button>
+            </div>
+        </div>
+        
+        <div id="add">
+
+        </div>
 
     </section>
 
